@@ -1,8 +1,12 @@
 # Label
 
+An `AutoLayoutTextView` subclass that acts like a label.
+
 ``` swift
 public class Label: AutoLayoutTextView
 ```
+
+Specifically, it is non-editable, does not draw a background by default, allows vibrancy, etc.
 
 ## Inheritance
 

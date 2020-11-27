@@ -1,12 +1,14 @@
 # LayerView
 
-A layer-backed view with additional APIs for setting background color,
-border width, border color, and corner radius. Use if you do not need
-to do custom drawing. Supports animations.
+A layer-backed view with additional APIs for setting background color, border width, border color, and corner radius.
 
 ``` swift
 open class LayerView: NSView
 ```
+
+Use if you do not need to do custom drawing.
+
+Supports animations.
 
 ## Inheritance
 
@@ -30,8 +32,7 @@ public required init?(coder: NSCoder)
 
 ### `backgroundColor`
 
-The background color of the view. Corresponds to the
-`backgroundColor` property of `CALayer`. Animatable.
+The background color of the view.
 
 ``` swift
 var backgroundColor = NSColor.clear
@@ -39,10 +40,13 @@ var backgroundColor = NSColor.clear
 
 The default value is no color.
 
+Animatable.
+
+> 
+
 ### `borderWidth`
 
-The width of the border around the view. Corresponds to the
-`borderWidth` property of `CALayer`.
+The width of the border around the view.
 
 ``` swift
 var borderWidth: BorderWidth
@@ -52,6 +56,8 @@ The default value is 0.
 
 To animate, use `animatableBorderWidthInPoints` or
 `animatableBorderWidthInPixels`.
+
+> 
 
 > 
 
@@ -85,8 +91,7 @@ to the current value of `borderWidth`.
 
 ### `borderColor`
 
-The color of the border around the view. Corresponds to the
-`borderColor` property of `CALayer`. Animatable.
+The color of the border around the view.
 
 ``` swift
 var borderColor = NSColor.black
@@ -94,16 +99,23 @@ var borderColor = NSColor.black
 
 The default value is opaque black.
 
+Animatable.
+
+> 
+
 ### `cornerRadius`
 
-The radius of the rounded corners of the view. Corresponds to the
-`cornerRadius` property of `CALayer`. Animatable.
+The radius of the rounded corners of the view.
 
 ``` swift
 var cornerRadius: CGFloat = 0
 ```
 
 The default value is 0.
+
+Animatable.
+
+> 
 
 ### `wantsUpdateLayer`
 

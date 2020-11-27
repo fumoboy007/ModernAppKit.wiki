@@ -7,6 +7,10 @@ can participate in layout outside of a scroll view.
 open class AutoLayoutTextView: NSTextView
 ```
 
+> 
+
+> 
+
 ## Inheritance
 
 `NSTextView`

@@ -1,13 +1,13 @@
 # EagerLayoutManager
 
 An `NSLayoutManager` subclass that performs layout immediately whenever text changes
-or whenever the geometry of a text container changes. `EagerLayoutManager` posts a
-`.didCompleteLayout` notification when it completes layout. The text storage must be
-an instance of `EagerTextStorage`.
+or whenever the geometry of a text container changes.
 
 ``` swift
 open class EagerLayoutManager: NSLayoutManager, EagerLayoutManaging
 ```
+
+> 
 
 ## Inheritance
 
@@ -52,5 +52,5 @@ open override func textContainerChangedGeometry(_ container: NSTextContainer)
 ### `performFullLayout()`
 
 ``` swift
-@objc open func performFullLayout()
+open func performFullLayout()
 ```
